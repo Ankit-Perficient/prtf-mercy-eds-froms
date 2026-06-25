@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p7752-e729659.adobeaemcloud.com/bin/franklin.delivery/Ankit-Perficient/prtf-mercy-eds-froms/main"
+    type: "markup"
+    suffix: ".html"
